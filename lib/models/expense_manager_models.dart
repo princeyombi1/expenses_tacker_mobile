@@ -35,6 +35,11 @@ class Expense{
       'tag': tag
     };
   }
+
+  @override
+  String toString() {
+    return 'Expense(amount: $amount, payee: $payee, date: ${date.toLocal().toString().split(' ')[0]})';
+  }
 }
 
 //CATEGORY
