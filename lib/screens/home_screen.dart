@@ -122,8 +122,15 @@ class _MyHomePageState extends State<MyHomePage> {
                               return Dismissible(
                                 key: Key(expense.id),
                                 direction: DismissDirection.endToStart,
+                                background: Container(
+                                  alignment: Alignment.centerRight,
+                                  padding: const EdgeInsets.symmetric(horizontal: 20),
+                                  color: Colors.red,
+                                  child: const Icon(Icons.delete, color: Colors.white),
+                                ),
                                 child: ListTile(
                                   title: Text(expense.payee),
+
                                   subtitle: Text(
                                     'Categorie : ${categories.firstWhere((cat) =>
                                     cat.id == expense.categoryId).name}'
